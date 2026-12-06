@@ -118,6 +118,27 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
 @media (hover:hover) and (pointer:fine){html,body,a,button,.look img,span[data-tip]{cursor:url(twinkle-body.png) 14 14,auto;cursor:-webkit-image-set(url(twinkle-body.png) 1x,url(twinkle-body@2x.png) 2x) 14 14,auto;cursor:image-set(url(twinkle-body.png) 1x,url(twinkle-body@2x.png) 2x) 14 14,auto}}
 .visit select option{color:#1A1033}
 @media (hover:hover) and (pointer:fine){*,*::before,*::after{cursor:url(twinkle-body.png) 14 14,auto!important;cursor:-webkit-image-set(url(twinkle-body.png) 1x,url(twinkle-body@2x.png) 2x) 14 14,auto!important;cursor:image-set(url(twinkle-body.png) 1x,url(twinkle-body@2x.png) 2x) 14 14,auto!important}.phrases span[data-tip]:nth-child(1){cursor:url(cursor-twinkle.png) 24 24,pointer!important;cursor:image-set(url(cursor-twinkle.png) 1x,url(cursor-twinkle@2x.png) 2x) 24 24,pointer!important}.phrases span[data-tip]:nth-child(2){cursor:url(cursor-bigstar.png) 24 24,pointer!important;cursor:image-set(url(cursor-bigstar.png) 1x,url(cursor-bigstar@2x.png) 2x) 24 24,pointer!important}.phrases span[data-tip]:nth-child(3){cursor:url(cursor-moon.png) 24 24,pointer!important;cursor:image-set(url(cursor-moon.png) 1x,url(cursor-moon@2x.png) 2x) 24 24,pointer!important}.phrases span[data-tip]:nth-child(4){cursor:url(cursor-girl.png) 24 24,pointer!important;cursor:image-set(url(cursor-girl.png) 1x,url(cursor-girl@2x.png) 2x) 24 24,pointer!important}.phrases span[data-tip]:nth-child(5){cursor:url(cursor-twinkle.png) 24 24,pointer!important;cursor:image-set(url(cursor-twinkle.png) 1x,url(cursor-twinkle@2x.png) 2x) 24 24,pointer!important}}
+
+.vnote{text-align:center;font-size:18px;line-height:1.7;color:#EDE4FF;max-width:660px;margin:0 auto 26px}
+.vsteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:960px;margin:0 auto 34px;padding:0;list-style:none;counter-reset:vs}
+.vsteps li{counter-increment:vs;position:relative;padding:18px 16px 16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(253,217,160,.22);text-align:center}
+.vsteps li:before{content:counter(vs);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin-bottom:8px;font-family:Fredoka,sans-serif;font-weight:600;color:#1A1033;background:linear-gradient(135deg,#FDE68A,#FDBA74 55%,#F9A8D4)}
+.vsteps b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:19px;color:#FDE68A;margin-bottom:4px}
+.vsteps span{display:block;font-size:14.5px;line-height:1.55;color:#DCD3F5}
+.vv{display:block;width:min(360px,100%);margin:0 auto 30px;border-radius:18px;background:#000;box-shadow:0 0 0 1px rgba(253,217,160,.35),0 20px 60px rgba(124,58,237,.4)}
+.vg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:960px;margin:0 auto}
+.vg img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;display:block;border-radius:12px;border:1px solid rgba(253,217,160,.35);box-shadow:0 6px 18px rgba(0,0,0,.4);cursor:zoom-in;transition:transform .2s ease,border-color .2s ease}
+.vg img:hover{transform:scale(1.05);border-color:#FDE68A}
+.vtap{text-align:center;font-size:14px;color:#C4B5FD;margin:12px 0 0}
+#vdim{position:fixed;inset:0;z-index:39;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(circle at 50% 50%,rgba(124,58,237,.30),rgba(5,3,15,.78) 70%)}
+#vdim.on{opacity:1}
+#vpeek{position:fixed;left:50%;top:50%;z-index:41;pointer-events:none;border-radius:18px;border:1px solid rgba(253,217,160,.55);box-shadow:0 24px 70px rgba(0,0,0,.7),0 0 60px rgba(253,186,116,.35);background:#05030F;object-fit:contain;opacity:0;transform:translate(-50%,-46%) scale(.9);transition:opacity .22s ease,transform .28s cubic-bezier(.2,1.3,.4,1)}
+#vpeek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.vspk{position:fixed;z-index:40;pointer-events:none;line-height:1;opacity:0;animation:vspk 1.1s ease-out forwards}
+@keyframes vspk{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}25%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1) rotate(60deg)}}
+@media(max-width:860px){.vsteps{grid-template-columns:1fr 1fr}.vg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.vsteps{grid-template-columns:1fr}.vg{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+.vfeat{margin:0 auto 26px;max-width:720px;text-align:center}.vfeat img{width:100%;display:block;border-radius:18px;border:1px solid rgba(253,217,160,.4);box-shadow:0 0 0 1px rgba(253,217,160,.2),0 20px 60px rgba(124,58,237,.4);cursor:zoom-in}.vfeat figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:#DCD3F5}
 </style>
 </head>
 <body>
@@ -167,6 +188,38 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
       <div class="card"><img style="object-position:70% 50%" loading="lazy" decoding="async" src="moon.jpg" alt="The Moon smiling as Twinkle soars past"><div><h3>The Moon</h3><p>A friendly face Twinkle zooms past on the way.</p></div></div>
       <div class="card"><img style="object-position:20% 100%" loading="lazy" decoding="async" src="girl.jpg" alt="A little girl pointing at a shooting star"><div><h3>The Little Girl</h3><p>She looked up at just the right moment.</p></div></div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="visits">
+  <div class="wrap">
+    <h2>Twinkle Goes to School</h2>
+    <figure class="vfeat"><img decoding="async" src="visit-15.jpg" alt="Misty and the class celebrating together after the reading"><figcaption>Misty and the class at El Rincon after the reading. Student faces are blurred to protect their privacy.</figcaption></figure>
+    <p class="vnote">Misty visits classrooms for a fun, interactive reading about trying your best and discovering what makes you shine. A visit takes about 30 minutes and works best in a single classroom.</p>
+    <ol class="vsteps">
+      <li><b>Meet Misty</b><span>A quick hello, then a read-aloud of Twinkle. Kids are welcome to chime in.</span></li>
+      <li><b>Share Your Spark</b><span>Everyone thinks about something special about themselves, and a few kids share.</span></li>
+      <li><b>Learn the Walk</b><span>Misty teaches a simple runway walk called Star Power Runway.</span></li>
+      <li><b>Walk &amp; Shine</b><span>Each child takes a turn on the runway and shares something special about themselves while the class claps.</span></li>
+    </ol>
+    <p class="vnote"><strong style="color:#FDE68A;font-family:Fredoka,sans-serif;font-weight:600">The goal of Star Power Runway:</strong> to build confidence. Walking the runway also helps kids practice speaking up in front of friends, celebrate what makes them different, cheer each other on, and move their bodies and have fun.</p>
+    <video class="vv" id="vvid" controls muted loop playsinline preload="metadata" poster="el-rincon-poster.jpg">
+      <source src="el-rincon-highlights.mp4" type="video/mp4">
+    </video>
+    <div class="vg">
+      <img loading="lazy" decoding="async" src="visit-01.jpg" alt="Misty reading Twinkle to a classroom of children on the rug">
+      <img loading="lazy" decoding="async" src="visit-02.jpg" alt="Children listening to the Twinkle story from the rug">
+      <img loading="lazy" decoding="async" src="visit-03.jpg" alt="Students gathered on the carpet during the Twinkle reading">
+      <img loading="lazy" decoding="async" src="visit-08.jpg" alt="Misty sharing the Twinkle picture book with the class">
+      <img loading="lazy" decoding="async" src="visit-09.jpg" alt="A wide view of the classroom during the reading">
+      <img loading="lazy" decoding="async" src="visit-10.jpg" alt="Children sitting and raising their hands during the story">
+      <img loading="lazy" decoding="async" src="visit-11.jpg" alt="Students lined up for the Star Power Runway">
+      <img loading="lazy" decoding="async" src="visit-12.jpg" alt="Misty guiding the children on the runway">
+      <img loading="lazy" decoding="async" src="visit-14.jpg" alt="Children posing with Misty during the runway">
+      <img loading="lazy" decoding="async" src="visit-16.jpg" alt="Misty outside the classroom after the visit">
+      <img loading="lazy" decoding="async" src="visit-17.jpg" alt="A signed copy of Twinkle with a handwritten note for the class">
+    </div>
+    <p class="vtap">Tap or click a photo to see it bigger.</p>
   </div>
 </section>
 
@@ -295,7 +348,49 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
   </div>
 </section>
 
-<div id="lkbox"><img alt=""></div><script>(function(){var b=document.getElementById('lkbox'),i=b.querySelector('img');document.querySelectorAll('.look img').forEach(function(m){m.addEventListener('click',function(){i.src=m.src;i.alt=m.alt;b.classList.add('on')})});b.addEventListener('click',function(){b.classList.remove('on')})})();</script>
+<div id="lkbox"><img alt=""></div><script>(function(){var b=document.getElementById('lkbox'),i=b.querySelector('img');document.querySelectorAll('.look img,.vg img,.vfeat img').forEach(function(m){m.addEventListener('click',function(){i.src=m.src;i.alt=m.alt;b.classList.add('on')})});b.addEventListener('click',function(){b.classList.remove('on')})})();</script>
+<script>(function(){
+var v=document.getElementById('vvid');
+if(v&&'IntersectionObserver' in window&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+ v.muted=true;
+ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.5){var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}})},{threshold:[0,.5,1]}).observe(v);
+}
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var pk=document.createElement('img');pk.id='vpeek';pk.alt='';
+ var dim=document.createElement('div');dim.id='vdim';
+ document.body.appendChild(dim);document.body.appendChild(pk);
+ var cols=['#FFFFFF','#FFF3C4','#FDE68A','#F9A8D4','#C4B5FD'],t;
+ function sparkle(){
+  if(calm)return;
+  var cx=innerWidth/2,cy=innerHeight/2,rw=Math.min(innerWidth*.5,innerHeight*.8*.8)/2,rh=Math.min(innerHeight*.8,760)/2;
+  for(var i=0;i<14;i++){
+   var a=Math.random()*6.283,e=document.createElement('i');
+   e.className='vspk';e.textContent=['\u2726','\u2727','\u2022'][i%3];
+   e.style.left=(cx+Math.cos(a)*rw*(.7+Math.random()*.5))+'px';
+   e.style.top=(cy+Math.sin(a)*rh*(.7+Math.random()*.5))+'px';
+   e.style.color=cols[i%cols.length];e.style.fontSize=(10+Math.random()*12)+'px';
+   e.style.textShadow='0 0 8px '+e.style.color;
+   e.style.setProperty('--dx',(Math.cos(a)*(30+Math.random()*50))+'px');
+   e.style.setProperty('--dy',(Math.sin(a)*(30+Math.random()*50))+'px');
+   e.style.animationDelay=(Math.random()*.25)+'s';
+   document.body.appendChild(e);setTimeout(function(x){x.remove()},1500,e);
+  }
+ }
+ function hide(){clearTimeout(t);pk.classList.remove('on');dim.classList.remove('on')}
+ document.querySelectorAll('.vg img').forEach(function(m){
+  m.addEventListener('mouseenter',function(){
+   clearTimeout(t);
+   var h=Math.min(innerHeight*.8,760),w=Math.min(innerWidth*.5,h*.8);
+   pk.src=m.src;pk.style.maxWidth=w+'px';pk.style.maxHeight=h+'px';
+   dim.classList.add('on');
+   t=setTimeout(function(){pk.classList.add('on');sparkle()},70);
+  });
+  m.addEventListener('mouseleave',hide);
+  m.addEventListener('click',hide);
+ });
+}
+})();</script>
 <footer>&copy; 2026 Misty Young &middot; ReadTwinkle.com</footer>
 <script>
 (function(){
