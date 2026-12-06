@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Book", "name": "Twinkle", "author": {"@type": "Person", "name": "Misty Young", "url": "https://readtwinkle.com/"}, "url": "https://readtwinkle.com/", "image": "https://readtwinkle.com/cover.jpg", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 3, "suggestedMaxAge": 8}, "genre": ["Children's picture book", "Self-esteem", "Bedtime story"], "description": "Twinkle is a little star with a big dream. A sparkly picture book about trying, trying again, and discovering that what makes you different may be exactly what makes you shine. Includes activity pages for young readers.", "sameAs": ["https://www.amazon.com/dp/B0HLP54TH8"], "offers": {"@type": "Offer", "url": "https://www.amazon.com/dp/B0HLP54TH8", "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": "Amazon"}}}, {"@type": "WebSite", "name": "Twinkle by Misty Young", "url": "https://readtwinkle.com/"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -68,7 +68,7 @@ body{font-family:Nunito,system-ui,sans-serif;color:#FFF3DC;background:#05030F;mi
 @keyframes tw{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:1;transform:scale(1.4)}}
 section,header,footer{position:relative;z-index:1}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{text-align:center;padding:42px 0 30px}
+header{text-align:center;padding:42px 0 0}
 header .wrap{display:flex;flex-direction:column;align-items:center;gap:28px}
 .title{width:min(560px,90vw);height:auto;filter:drop-shadow(0 0 22px rgba(253,186,116,.55))}
 .by{font-family:Fredoka,sans-serif;font-size:clamp(20px,4vw,28px);color:#FDD9A0;margin:-12px 0 0}
@@ -139,6 +139,7 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
 @media(max-width:860px){.vsteps{grid-template-columns:1fr 1fr}.vg{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:520px){.vsteps{grid-template-columns:1fr}.vg{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 .vfeat{margin:0 auto 26px;max-width:720px;text-align:center}.vfeat img{width:100%;display:block;border-radius:18px;border:1px solid rgba(253,217,160,.4);box-shadow:0 0 0 1px rgba(253,217,160,.2),0 20px 60px rgba(124,58,237,.4);cursor:zoom-in}.vfeat figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:#DCD3F5}
+.avisit{display:inline-flex;align-items:center;gap:10px;margin-top:-10px;padding:5px 16px 5px 5px;border-radius:999px;text-decoration:none;color:#FDD9A0;background:rgba(255,255,255,.06);border:1px solid rgba(253,217,160,.4);transition:transform .2s ease,border-color .2s ease}.avisit .ph{position:relative;flex:none;width:44px;height:44px;border-radius:50%;overflow:hidden;border:1px solid rgba(253,217,160,.6)}.avisit .ph img{position:absolute;max-width:none;height:auto;width:185px;left:-75px;top:-35px}.avisit .tx{font-family:"Patrick Hand","Comic Sans MS",cursive;font-size:19px;line-height:1}.avisit b{font-family:"Patrick Hand",sans-serif;color:#FDE68A;font-size:22px;line-height:1}.avisit:hover{transform:translateY(-2px);border-color:#FDE68A}
 </style>
 </head>
 <body>
@@ -150,10 +151,11 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
     <p class="by"><span>Written by</span>Misty Young</p>
     <img class="cover" src="cover.jpg" fetchpriority="high" alt="Twinkle book cover: a smiling glowing star surrounded by swirling light in a starry sky">
     <a class="btn" href="https://www.amazon.com/dp/B0HLP54TH8" target="_blank" rel="noopener">Get Twinkle on Amazon ✨</a>
+    <a class="avisit" href="#visits"><span class="ph"><img src="visit-15.jpg" alt=""></span><span class="tx">Author visits</span><b aria-hidden="true">&rsaquo;</b></a>
   </div>
 </header>
 
-<section class="sec">
+<section class="sec" style="padding-top:30px">
   <div class="wrap">
     <h2>About the Book</h2>
     <div class="about-book">
@@ -220,6 +222,7 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
       <img loading="lazy" decoding="async" src="visit-17.jpg" alt="A signed copy of Twinkle with a handwritten note for the class">
     </div>
     <p class="vtap">Tap or click a photo to see it bigger.</p>
+    <p class="center" style="margin-top:26px"><a class="btn" href="#readings">Invite Misty to Your School &#10024;</a></p>
   </div>
 </section>
 
@@ -390,6 +393,14 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches){
   m.addEventListener('click',hide);
  });
 }
+})();</script>
+<script>(function(){
+if(!matchMedia('(hover:none)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var C=['#ffffff','#ffffff','#FFF3C4','#FDE68A','#FFD6E8','#D6EBFF','#E6DAFF'],n=0,last=0;
+var st=document.createElement('style');st.textContent='.tdust{position:fixed;pointer-events:none;z-index:2147483647;border-radius:50%;animation:tdust .8s ease-out forwards}@keyframes tdust{0%{opacity:0;transform:translate(0,0) scale(1)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}}';document.head.appendChild(st);
+function puff(x,y,spread,life){var d=document.createElement('span'),c=C[Math.random()*C.length|0],z=1.5+Math.random()*2.5;d.className='tdust';d.style.width=d.style.height=z+'px';d.style.left=x+'px';d.style.top=y+'px';d.style.background=c;d.style.boxShadow='0 0 5px '+c;d.style.setProperty('--dx',(Math.random()-.5)*spread+'px');d.style.setProperty('--dy',(Math.random()-.3)*spread+'px');document.body.appendChild(d);n++;setTimeout(function(){d.remove();n--},life||850)}
+document.addEventListener('touchstart',function(e){var t=e.touches[0];if(!t)return;for(var i=0;i<12;i++)puff(t.clientX,t.clientY,70)},{passive:true});
+document.addEventListener('touchmove',function(e){var t=e.touches[0],now=performance.now();if(!t||now-last<30||n>70)return;last=now;puff(t.clientX,t.clientY,26);puff(t.clientX,t.clientY,26)},{passive:true});
 })();</script>
 <footer>&copy; 2026 Misty Young &middot; ReadTwinkle.com</footer>
 <script>
