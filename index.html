@@ -25,12 +25,12 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Book", "name": "Twinkle", "author": {"@type": "Person", "name": "Misty Young", "url": "https://readtwinkle.com/"}, "url": "https://readtwinkle.com/", "image": "https://readtwinkle.com/cover.jpg", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 3, "suggestedMaxAge": 8}, "genre": ["Children's picture book", "Self-esteem", "Bedtime story"], "description": "Twinkle is a little star with a big dream. A sparkly picture book about trying, trying again, and discovering that what makes you different may be exactly what makes you shine. Includes activity pages for young readers.", "sameAs": ["https://www.amazon.com/dp/B0HLP54TH8"], "offers": {"@type": "Offer", "url": "https://www.amazon.com/dp/B0HLP54TH8", "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": "Amazon"}}}, {"@type": "WebSite", "name": "Twinkle by Misty Young", "url": "https://readtwinkle.com/"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0}
 html{scroll-behavior:smooth}
-body{font-family:Nunito,system-ui,sans-serif;color:#FFF3DC;background:#05030F;min-height:100vh;overflow-x:hidden}
+body{font-family:'Comic Neue',sans-serif;color:#FFF3DC;background:#05030F;min-height:100vh;overflow-x:hidden}
 .sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;transform:translateZ(0);background-image:radial-gradient(ellipse at 20% 5%,rgba(124,58,237,.24),transparent 55%),radial-gradient(ellipse at 85% 30%,rgba(236,72,153,.14),transparent 50%),radial-gradient(ellipse at 50% 100%,rgba(251,146,60,.10),transparent 60%);}
 .sky .ly{position:absolute;left:0;right:0;top:0;height:160%;will-change:transform}
 .sh-head{position:fixed;z-index:6;pointer-events:none;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px #FFF3C4,0 0 16px 5px rgba(249,168,212,.55)}
@@ -40,12 +40,12 @@ body{font-family:Nunito,system-ui,sans-serif;color:#FFF3DC;background:#05030F;mi
 .flash{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),rgba(255,236,170,.22),rgba(249,168,212,.08) 35%,transparent 65%);animation:flash 1.2s ease-out forwards}
 @keyframes flash{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
 .phrases span[data-tip]{position:relative;cursor:help}
-.phrases span[data-tip]:after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);width:max-content;max-width:240px;font-family:Nunito,sans-serif;font-size:15px;line-height:1.45;padding:10px 14px;border-radius:12px;background:#1A1033;border:1px solid rgba(253,217,160,.45);color:#FFF3DC;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:20}
+.phrases span[data-tip]:after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);width:max-content;max-width:240px;font-family:'Comic Neue',sans-serif;font-size:15px;line-height:1.45;padding:10px 14px;border-radius:12px;background:#1A1033;border:1px solid rgba(253,217,160,.45);color:#FFF3DC;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:20}
 .phrases span[data-tip]:hover:after,.phrases span[data-tip].show:after{opacity:1;transform:translate(-50%,0)}
 .phrases span.soar{cursor:pointer}
 .sky.burst i{animation-duration:.7s!important;opacity:1;box-shadow:0 0 6px 1px #FDE68A}
 .soon{max-width:640px;margin:0 auto;text-align:center;padding:34px 26px;border-radius:24px;background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(236,72,153,.16));border:1px dashed rgba(253,217,160,.45)}
-.soon .pill{display:inline-block;font-family:Fredoka,sans-serif;font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:#1A1033;background:#FDE68A;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.soon .pill{display:inline-block;font-family:'Comic Neue',sans-serif;font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:#1A1033;background:#FDE68A;padding:6px 14px;border-radius:999px;margin-bottom:14px}
 .soon .plush{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}.soon .plush input{flex:1 1 180px;padding:13px 16px;border-radius:14px;border:1px solid rgba(253,217,160,.35);background:rgba(255,255,255,.06);color:#FFF3DC;font:inherit;font-size:16px}.soon .plush input::placeholder{color:#B9AEDB}.soon .plush button{border:0;cursor:pointer}.soon p{font-size:18px;line-height:1.7;color:#EDE4FF;margin:0}
 .visit{max-width:640px;margin:0 auto}
 .visit>p{text-align:center;font-size:18px;line-height:1.7;color:#EDE4FF;margin:0 0 10px}
@@ -55,12 +55,12 @@ body{font-family:Nunito,system-ui,sans-serif;color:#FFF3DC;background:#05030F;mi
 .visit input::placeholder,.visit textarea::placeholder{color:#B9AEDB}
 .visit .full{grid-column:1/-1}
 .visit button{grid-column:1/-1;justify-self:center;border:0;cursor:pointer}
-.sent{display:none;text-align:center;color:#FDE68A;font-family:Fredoka,sans-serif;font-size:20px;margin-top:16px}
+.sent{display:none;text-align:center;color:#FDE68A;font-family:'Comic Neue',sans-serif;font-size:20px;margin-top:16px}
 @media(max-width:600px){.visit form{grid-template-columns:1fr}.sec{padding:40px 0}.btn{font-size:18px;padding:14px 28px}.cast{gap:12px}.card h3{font-size:19px}.card p{font-size:14px}.by span{letter-spacing:.2em}}
 .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto}
 .res a{display:block;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(196,181,253,.28);color:#FFF3DC;text-decoration:none;transition:transform .2s ease,border-color .2s ease}
 .res a:hover{transform:translateY(-3px);border-color:#FDE68A}
-.res b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;color:#FDE68A;margin-bottom:4px}
+.res b{display:block;font-family:'Comic Neue',sans-serif;font-weight:600;font-size:18px;color:#FDE68A;margin-bottom:4px}
 .res span{font-size:14px;line-height:1.5;color:#DCD3F5}
 .res-intro{text-align:center;color:#EDE4FF;font-size:17px;margin:0 auto 22px;max-width:620px}
 @media(max-width:860px){.res{grid-template-columns:1fr 1fr}}@media(max-width:520px){.res{grid-template-columns:1fr}}
@@ -71,25 +71,25 @@ section,header,footer{position:relative;z-index:1}
 header{text-align:center;padding:42px 0 0}
 header .wrap{display:flex;flex-direction:column;align-items:center;gap:28px}
 .title{width:min(560px,90vw);height:auto;filter:drop-shadow(0 0 22px rgba(253,186,116,.55))}
-.by{font-family:Fredoka,sans-serif;font-size:clamp(20px,4vw,28px);color:#FDD9A0;margin:-12px 0 0}
+.by{font-family:'Comic Neue',sans-serif;font-size:clamp(20px,4vw,28px);color:#FDD9A0;margin:-12px 0 0}
 .by span{display:block;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#C4B5FD;margin-bottom:4px}
 .cover{width:min(760px,100%);border-radius:14px;box-shadow:0 0 0 1px rgba(253,217,160,.35),0 30px 80px rgba(124,58,237,.45),0 0 120px rgba(251,146,60,.25)}
-.btn{display:inline-block;font-family:Fredoka,sans-serif;font-weight:600;font-size:20px;color:#1A1033;background:linear-gradient(135deg,#FDE68A,#FDBA74 55%,#F9A8D4);padding:16px 38px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(251,146,60,.4);transition:transform .2s ease,box-shadow .2s ease}
+.btn{display:inline-block;font-family:'Comic Neue',sans-serif;font-weight:600;font-size:20px;color:#1A1033;background:linear-gradient(135deg,#FDE68A,#FDBA74 55%,#F9A8D4);padding:16px 38px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(251,146,60,.4);transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 14px 40px rgba(251,146,60,.55)}
-h2{font-family:Fredoka,sans-serif;font-weight:600;font-size:clamp(30px,5vw,44px);margin:0 0 18px;text-align:center;background:linear-gradient(90deg,#FDE68A,#FDBA74,#F9A8D4);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:'Comic Neue',sans-serif;font-weight:600;font-size:clamp(30px,5vw,44px);margin:0 0 18px;text-align:center;background:linear-gradient(90deg,#FDE68A,#FDBA74,#F9A8D4);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sec{padding:56px 0}
 .about-book{max-width:700px;margin:0 auto;text-align:center;font-size:19px;line-height:1.8;color:#EDE4FF}
 .about-book p{margin:0 0 16px}
-.big-quote{font-family:Fredoka,sans-serif;font-size:clamp(24px,4.4vw,36px);line-height:1.3;color:#FDD9A0;text-align:center;max-width:760px;margin:10px auto 0;text-shadow:0 0 24px rgba(251,146,60,.45)}
+.big-quote{font-family:'Comic Neue',sans-serif;font-size:clamp(24px,4.4vw,36px);line-height:1.3;color:#FDD9A0;text-align:center;max-width:760px;margin:10px auto 0;text-shadow:0 0 24px rgba(251,146,60,.45)}
 .cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .card{background:rgba(255,255,255,.04);border:1px solid rgba(253,217,160,.22);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(124,58,237,.35)}
 .card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .card div{padding:14px 16px 18px;text-align:center}
-.card h3{font-family:Fredoka,sans-serif;font-weight:600;font-size:22px;margin:0 0 6px;color:#FDE68A}
+.card h3{font-family:'Comic Neue',sans-serif;font-weight:600;font-size:22px;margin:0 0 6px;color:#FDE68A}
 .card p{margin:0;font-size:15px;line-height:1.55;color:#DCD3F5}
 .phrases{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:900px;margin:0 auto}
-.phrases span{font-family:Fredoka,sans-serif;font-size:clamp(17px,2.6vw,22px);padding:12px 22px;border-radius:999px;background:rgba(124,58,237,.18);border:1px solid rgba(196,181,253,.35);color:#FFF3DC;animation:glow 4s ease-in-out infinite}
+.phrases span{font-family:'Comic Neue',sans-serif;font-size:clamp(17px,2.6vw,22px);padding:12px 22px;border-radius:999px;background:rgba(124,58,237,.18);border:1px solid rgba(196,181,253,.35);color:#FFF3DC;animation:glow 4s ease-in-out infinite}
 .phrases span:nth-child(2n){animation-delay:1s;background:rgba(236,72,153,.16);border-color:rgba(249,168,212,.35)}
 .phrases span:nth-child(3n){animation-delay:2s;background:rgba(251,146,60,.14);border-color:rgba(253,186,116,.4)}
 @keyframes glow{0%,100%{box-shadow:0 0 0 rgba(253,186,116,0)}50%{box-shadow:0 0 22px rgba(253,186,116,.35)}}
@@ -97,9 +97,9 @@ h2{font-family:Fredoka,sans-serif;font-weight:600;font-size:clamp(30px,5vw,44px)
 .author img{width:100%;border-radius:20px;box-shadow:0 0 0 1px rgba(253,217,160,.3),0 20px 60px rgba(124,58,237,.4)}
 .author p{font-size:17px;line-height:1.75;color:#EDE4FF;margin:0 0 14px}
 .author .name{color:#F9A8D4;font-weight:700}
-.soar{font-family:Fredoka,sans-serif;font-weight:700;font-size:20px;color:#F0ABFC;line-height:1.5;margin-top:6px}
+.soar{font-family:'Comic Neue',sans-serif;font-weight:700;font-size:20px;color:#F0ABFC;line-height:1.5;margin-top:6px}
 .dedication{text-align:center;font-size:18px;line-height:1.7;color:#EDE4FF;max-width:620px;margin:0 auto}
-.dedication em{display:block;margin-top:10px;font-family:Fredoka,sans-serif;font-style:normal;font-size:24px;color:#F9A8D4}
+.dedication em{display:block;margin-top:10px;font-family:'Comic Neue',sans-serif;font-style:normal;font-size:24px;color:#F9A8D4}
 .center{text-align:center}
 footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
 @media (max-width:860px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.author{grid-template-columns:1fr;text-align:center}.author img{max-width:300px;margin:0 auto}}
@@ -122,8 +122,8 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
 .vnote{text-align:center;font-size:18px;line-height:1.7;color:#EDE4FF;max-width:660px;margin:0 auto 26px}
 .vsteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:960px;margin:0 auto 34px;padding:0;list-style:none;counter-reset:vs}
 .vsteps li{counter-increment:vs;position:relative;padding:18px 16px 16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(253,217,160,.22);text-align:center}
-.vsteps li:before{content:counter(vs);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin-bottom:8px;font-family:Fredoka,sans-serif;font-weight:600;color:#1A1033;background:linear-gradient(135deg,#FDE68A,#FDBA74 55%,#F9A8D4)}
-.vsteps b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:19px;color:#FDE68A;margin-bottom:4px}
+.vsteps li:before{content:counter(vs);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin-bottom:8px;font-family:'Comic Neue',sans-serif;font-weight:600;color:#1A1033;background:linear-gradient(135deg,#FDE68A,#FDBA74 55%,#F9A8D4)}
+.vsteps b{display:block;font-family:'Comic Neue',sans-serif;font-weight:600;font-size:19px;color:#FDE68A;margin-bottom:4px}
 .vsteps span{display:block;font-size:14.5px;line-height:1.55;color:#DCD3F5}
 .vv{display:block;width:min(360px,100%);margin:0 auto 30px;border-radius:18px;background:#000;box-shadow:0 0 0 1px rgba(253,217,160,.35),0 20px 60px rgba(124,58,237,.4)}
 .vg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;max-width:960px;margin:0 auto}
@@ -139,7 +139,7 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
 @media(max-width:860px){.vsteps{grid-template-columns:1fr 1fr}.vg{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:520px){.vsteps{grid-template-columns:1fr}.vg{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 .vfeat{margin:0 auto 26px;max-width:720px;text-align:center}.vfeat img{width:100%;display:block;border-radius:18px;border:1px solid rgba(253,217,160,.4);box-shadow:0 0 0 1px rgba(253,217,160,.2),0 20px 60px rgba(124,58,237,.4);cursor:zoom-in}.vfeat figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:#DCD3F5}
-.avisit{display:inline-flex;align-items:center;gap:10px;margin-top:-10px;padding:5px 16px 5px 5px;border-radius:999px;text-decoration:none;color:#FDD9A0;background:rgba(255,255,255,.06);border:1px solid rgba(253,217,160,.4);transition:transform .2s ease,border-color .2s ease}.avisit .ph{position:relative;flex:none;width:44px;height:44px;border-radius:50%;overflow:hidden;border:1px solid rgba(253,217,160,.6)}.avisit .ph img{position:absolute;max-width:none;height:auto;width:185px;left:-75px;top:-35px}.avisit .tx{font-family:"Patrick Hand","Comic Sans MS",cursive;font-size:19px;line-height:1}.avisit b{font-family:"Patrick Hand",sans-serif;color:#FDE68A;font-size:22px;line-height:1}.avisit:hover{transform:translateY(-2px);border-color:#FDE68A}
+.avisit{display:inline-flex;align-items:center;gap:10px;margin-top:-10px;padding:5px 16px 5px 5px;border-radius:999px;text-decoration:none;color:#FDD9A0;background:rgba(255,255,255,.06);border:1px solid rgba(253,217,160,.4);transition:transform .2s ease,border-color .2s ease}.avisit .ph{position:relative;flex:none;width:44px;height:44px;border-radius:50%;overflow:hidden;border:1px solid rgba(253,217,160,.6)}.avisit .ph img{position:absolute;max-width:none;height:auto;width:185px;left:-75px;top:-35px}.avisit .tx{font-family:'Comic Neue',sans-serif;font-size:19px;line-height:1}.avisit b{font-family:'Comic Neue',sans-serif;color:#FDE68A;font-size:22px;line-height:1}.avisit:hover{transform:translateY(-2px);border-color:#FDE68A}
 </style>
 </head>
 <body>
@@ -204,11 +204,11 @@ footer{text-align:center;padding:20px 20px 40px;font-size:13px;color:#A99BD6}
       <li><b>Learn the Walk</b><span>Misty teaches a simple runway walk called Star Power Runway.</span></li>
       <li><b>Walk &amp; Shine</b><span>Each child takes a turn on the runway and shares something special about themselves while the class claps.</span></li>
     </ol>
-    <p class="vnote"><strong style="color:#FDE68A;font-family:Fredoka,sans-serif;font-weight:600">The goal of Star Power Runway:</strong> to build confidence. Walking the runway also helps kids practice speaking up in front of friends, celebrate what makes them different, cheer each other on, and move their bodies and have fun.</p>
+    <p class="vnote"><strong style="color:#FDE68A;font-family:'Comic Neue',sans-serif;font-weight:600">The goal of Star Power Runway:</strong> to build confidence. Walking the runway also helps kids practice speaking up in front of friends, celebrate what makes them different, cheer each other on, and move their bodies and have fun.</p>
     <video class="vv" id="vvid" controls muted loop playsinline preload="metadata" poster="el-rincon-poster.jpg">
       <source src="el-rincon-highlights.mp4" type="video/mp4">
     </video>
-    <p class="vnote" style="text-align:center;margin-top:-14px"><a href="video.html" style="color:#FDE68A;font-family:Fredoka,sans-serif;font-weight:600;text-decoration:none">Share this video ✨</a></p>
+    <p class="vnote" style="text-align:center;margin-top:-14px"><a href="video.html" style="color:#FDE68A;font-family:'Comic Neue',sans-serif;font-weight:600;text-decoration:none">Share this video ✨</a></p>
     <div class="vg">
       <img loading="lazy" decoding="async" src="visit-01.jpg" alt="Misty reading Twinkle to a classroom of children on the rug">
       <img loading="lazy" decoding="async" src="visit-02.jpg" alt="Children listening to the Twinkle story from the rug">
